@@ -5,6 +5,9 @@
 [![iOS](https://img.shields.io/badge/iOS-18%2B-blue.svg)](https://www.apple.com/ios/)
 [![Swift](https://img.shields.io/badge/Swift-6-orange.svg)](https://swift.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6.svg)](https://apps.apple.com/app/id6780920353)
+
+**📲 Now live on the App Store — [download GapSpark](https://apps.apple.com/app/id6780920353) (free, iOS 18+).**
 
 ## What is GapSpark?
 
@@ -127,7 +130,9 @@ See the [Privacy Policy](https://ai-autosite.github.io/gapspark-privacy/) for de
 
 ## Status
 
-🚧 **Pre-release** — currently in active development. Targeting App Store submission soon.
+✅ **Live on the App Store** — [download GapSpark](https://apps.apple.com/app/id6780920353) (free, iOS 18+). Actively maintained, with new review data analyzed automatically every day.
+
+A public, read-only dashboard of the live dataset — pain-point count, analysis progress, and category breakdown — is at **[dashboard.defrust.com](https://dashboard.defrust.com)**.
 
 ## License
 
